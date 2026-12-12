@@ -1,0 +1,7 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+#HttpOnly_.oliolifoundation.wixsite.com	TRUE	/	TRUE	1795852390	__cf_bm	PWXoNEMsRxMMuxnp8NrB.3ofuqhElZHFoMHcl9jZ8Rs-1795850590.0000494-1.0.1.1-sLlCuUvQvi62Twu.B4OCEzB3y6tMP8SJkpYm4omBboSa1xJug7Pbi3OwrpfQcHsgzU8SqGkUFSvuhNKnndUOrtvjC6507efqCHQMkFvdI_dles5nmewV2KKIvhZk5q.z
+oliolifoundation.wixsite.com	FALSE	/	TRUE	0	client-session-bind	7597b9ea-45c2-4297-94b9-fa31c0b8751d
+#HttpOnly_oliolifoundation.wixsite.com	FALSE	/	TRUE	0	server-session-bind	7597b9ea-45c2-4297-94b9-fa31c0b8751d
+oliolifoundation.wixsite.com	FALSE	/	FALSE	1795850694	ssr-caching	cache#desc=miss#varnish=miss_miss#dc#desc=cloudflare_ireland-phy
+.oliolifoundation.wixsite.com	TRUE	/	TRUE	0	XSRF-TOKEN	1795850674|qrsoJCrWBoVm
